@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CyberTest — laboratório educativo de conscientização contra links suspeitos.">
+  <title>CyberTest | Security Awareness Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">C<span>_</span></span><span>CYBER<span class="muted">TEST</span><small>SECURITY AWARENESS LAB</small></span></a>
+    <nav><a href="#laboratorio">Laboratório</a><a href="#relatorio">Relatórios</a><a href="#boas-praticas">Boas práticas</a></nav>
+    <span class="status"><i></i> AMBIENTE SEGURO</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> TREINAMENTO DE SEGURANÇA DIGITAL</div>
+      <h1>Seu clique pode ser<br><em> sua primeira defesa.</em></h1>
+      <p>Treine sua percepção contra links suspeitos em uma simulação educativa. Nenhuma senha, código ou dado de login é solicitado ou armazenado.</p>
+      <div class="hero-actions"><a class="btn primary" href="#laboratorio">Iniciar simulação <b>↗</b></a><a class="text-link" href="#boas-praticas">Conhecer as proteções <span>→</span></a></div>
+      <div class="hero-note"><span class="pulse"></span> SIMULAÇÃO LOCAL • SEM ACESSO A CONTAS REAIS</div>
+    </section>
+
+    <section class="metrics">
+      <div><strong>02</strong><span>CENÁRIOS DE TREINO</span></div>
+      <div><strong>00</strong><span>SENHAS COLETADAS</span></div>
+      <div><strong>100%</strong><span>EDUCATIVO</span></div>
+      <div><strong>01</strong><span>OBJETIVO: PREVENÇÃO</span></div>
+    </section>
+
+    <section id="laboratorio" class="section">
+      <div class="section-head"><div><div class="eyebrow">01 / LABORATÓRIO</div><h2>Escolha seu cenário</h2></div><span class="tag">SIMULAÇÃO CONTROLADA</span></div>
+      <div class="scenario-grid">
+        <article class="scenario">
+          <div class="scenario-top"><span class="app-icon insta">◎</span><span class="difficulty">INTERMEDIÁRIO</span></div>
+          <h3>Alerta de Instagram</h3>
+          <p>Analise uma mensagem fictícia sobre uma suposta violação de conta e identifique os sinais de golpe.</p>
+          <div class="scenario-meta"><span>◇ Engenharia social</span><span>⏱ 2 min</span></div>
+          <button class="btn full" data-scenario="instagram">Executar teste <b>→</b></button>
+        </article>
+        <article class="scenario">
+          <div class="scenario-top"><span class="app-icon whats">◉</span><span class="difficulty">INTERMEDIÁRIO</span></div>
+          <h3>Alerta de WhatsApp</h3>
+          <p>Avalie um convite fictício para “validar” sua conta e descubra por que códigos de verificação nunca devem ser compartilhados.</p>
+          <div class="scenario-meta"><span>◇ Roubo de acesso</span><span>⏱ 2 min</span></div>
+          <button class="btn full" data-scenario="whatsapp">Executar teste <b>→</b></button>
+        </article>
+      </div>
+    </section>
+
+    <section id="relatorio" class="section report-section">
+      <div class="section-head"><div><div class="eyebrow">02 / DESEMPENHO</div><h2>Seu relatório</h2></div><button id="reset" class="quiet">Zerar histórico ↻</button></div>
+      <div class="report-card">
+        <div class="score-wrap"><div class="score-ring"><strong id="score">—</strong><small>NOTA</small></div></div>
+        <div class="report-info"><h3 id="report-title">Comece seu primeiro teste</h3><p id="report-desc">Conclua um cenário para visualizar seu desempenho e receber recomendações personalizadas.</p><div class="progress"><span id="progress"></span></div><div class="report-foot"><span id="completed">0 de 2 cenários concluídos</span><span id="accuracy">Aproveitamento: —</span></div></div>
+      </div>
+      <div id="history" class="history"></div>
+    </section>
+
+    <section id="boas-praticas" class="section practices">
+      <div class="section-head"><div><div class="eyebrow">03 / DEFESA</div><h2>Regras de ouro</h2></div></div>
+      <div class="practice-grid">
+        <div><b>01</b><h3>Confira o endereço</h3><p>Veja o domínio completo. Letras trocadas, palavras extras e encurtadores podem esconder destinos perigosos.</p></div>
+        <div><b>02</b><h3>Não compartilhe códigos</h3><p>Códigos de autenticação e recuperação são pessoais. Nenhum contato confiável deve pedir que você os envie.</p></div>
+        <div><b>03</b><h3>Ative a autenticação em duas etapas</h3><p>Use os recursos oficiais de segurança e mantenha e-mail e telefone de recuperação atualizados.</p></div>
+        <div><b>04</b><h3>Entre pelo app oficial</h3><p>Se receber um alerta, feche o link e confira a notificação diretamente no aplicativo ou site oficial digitado por você.</p></div>
+      </div>
+    </section>
+    <footer><div class="brand small-brand"><span class="brand-mark">C<span>_</span></span><span>CYBER<span class="muted">TEST</span><small>SECURITY AWARENESS LAB</small></span></div><p>Projeto educativo independente. Não é afiliado à Meta, Instagram ou WhatsApp.</p><span>© 2026 CYBERTEST • PRIVACIDADE POR DESIGN</span></footer>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <div class="eyebrow">SIMULAÇÃO INTERATIVA</div>
+      <div id="quiz-content"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body></html>
